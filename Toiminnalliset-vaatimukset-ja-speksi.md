@@ -14,7 +14,9 @@ Ohjelman on tarkoitus hakea omasta tietokannasta pelin eri turnauksien tietoja j
 |<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450"> |<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450"> |
 
 ## Mockup
-<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/1.PNG" width="400"> <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/2.PNG" width="400">
+|               |             |
+| ------------- |:-------------:|
+|<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/1.PNG" width="400"> | <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/2.PNG" width="400"> |
 
 
 
