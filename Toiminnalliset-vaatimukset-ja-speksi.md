@@ -1,1 +1,0 @@
-toiminnalliset vaatimukset ja speksi
