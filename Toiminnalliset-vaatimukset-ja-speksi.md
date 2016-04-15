@@ -3,15 +3,17 @@ Welcome to the Windows-ohjelmointi-harjoitustyo-IMGLMM wiki!
 ## Harjoitustyö suunnitelma
 Harjoitustyönä on tarkoitus toteuttaa Esport seuranta ohjelma joka kerää turnaus sekä ottelu tietoja League of legends nimisestä pelistä joka on yksi suosituimpia esport pelejä.
 
-Ohjelman on tarkoitus hakea omasta tietokannasta pelin eri turnauksien tietoja joita käytetään hyväksi perus tödennäköisyyksien laskemiseen sekä helpottaa tilastoseurantaa loppukäyttäjälle jotka ovat kiinnostuneita pelin joukkueiden suorituksista. Lopuksi ohjelma hakee eri veikkaus sivustoilta mahdollisia vedonlyöntikertoimia ja näyttää ne ottelun näyttö ikkunassa.
+Ohjelman on tarkoitus hakea omasta tietokannasta pelin eri turnauksien tietoja joita käytetään hyväksi perus tödennäköisyyksien laskemiseen sekä helpottaa tilastoseurantaa loppukäyttäjälle jotka ovat kiinnostuneita pelin joukkueiden suorituksista. Lopuksi ohjelma hakee eri veikkaus sivustoilta mahdollisia vedonlyöntikertoimia ja näyttää ne ottelun statiikka näyttö ikkunassa.
 
-## Arkkitehtuuri kaavio
+## Tärkeimmät toiminnallisuudet & Arkkitehtuuri kaavio
+Ohjelman tärkeimpänä toiminnallisuutena on tiedon hakeminen sekä sen käsitteleminen omasta tietokannasta. Tietokanta hakun ominaisuus toteutetaan mahdollisesti LINQ kirjastolla. Kun tieto on saatua haettua tietokannasta onnistuneesti ohjelma analysoi ja laskee jokaiselle tulevalle ottelulle yleisimpien vedonlyönti kohteiden todennälöisyyskisä jotka on saatu laskettua aiemmista otteluiden tilastoista.
+
+
+
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/esportBook.png">
 
 ## Tietokanta
-| Vanha           | Uusi           |
-| ------------- |:-------------:|
-|<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450"> |<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450"> |
+<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450">
 
 ## Mockup
 
