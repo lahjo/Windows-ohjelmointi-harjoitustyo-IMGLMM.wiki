@@ -1,5 +1,3 @@
-Welcome to the Windows-ohjelmointi-harjoitustyo-IMGLMM wiki!
-
 ## Harjoitustyö suunnitelma
 Harjoitustyönä on tarkoitus toteuttaa Esport seuranta ohjelma joka kerää turnaus sekä ottelu tietoja League of legends nimisestä pelistä joka on yksi suosituimpia esport pelejä.
 
