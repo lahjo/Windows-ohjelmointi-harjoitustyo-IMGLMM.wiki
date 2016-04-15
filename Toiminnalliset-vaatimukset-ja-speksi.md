@@ -14,12 +14,12 @@ Alla olevassa kuvassa on kuvattu Ohjelmiston arkkitehtuuri toteutuksesta.
 
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/esportBook.png">
 
-## Tietokanta
+### Tietokanta
 Alla olevassa kuvassa on alustava suunitelma tietokanta ratkaisusta
 
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450">
 
-## Mockup
+### Mockup
 Käyttöliittymä on pyritty pitämään yksinkertaisen ja simppelinä
 
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/1.PNG" width="400">
