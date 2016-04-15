@@ -9,5 +9,9 @@ Toteutumatta jääneiden ominaisuuksia oli veikkaus sivustojen kertoimien haku o
 Tietokanta haku Linqu:lla jätettiin toteuttamatta ja jouduttiin korvaamaan json parseauksella koska kyseiseen tietokantaan ei saatu yhdistettyä ulkopuolelta.
 
 ### Toteutettu käyttöliittymä
+<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/main1.PNG" width="450">
+<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/main2.PNG" width="450">
+<img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/gameInfo.PNG" width="450">
+
 
 
