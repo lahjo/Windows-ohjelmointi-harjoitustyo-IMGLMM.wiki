@@ -6,5 +6,5 @@ Ohjelmaan ei saatu toteutettua kaikkea mitä alkusuunitelmaan oli listattu. Ohje
 
 Toteutumatta jääneiden ominaisuuksia oli veikkaus sivustojen kertoimien haku ohjelmaan, koska miltein jokainen veikkaus sivusto käytti flash pohjaista palveua ja näin ollen sivuston crawlaus oli hankalaa koska ohjelman olisi pitänyt tunnistaa milloin kontentti on latautunut sivulle ennekuin data olisi otettu talteen sivulta.
 
-Tietokanta haku Linqu:lla jätettiin toteuttamatta ja jouduttiin kormaamaan json parseauksella koska kyseiseen tietokantaan ei saatu yhdistettyä ulkopuolelta.
+Tietokanta haku Linqu:lla jätettiin toteuttamatta ja jouduttiin korvaamaan json parseauksella koska kyseiseen tietokantaan ei saatu yhdistettyä ulkopuolelta.
 
