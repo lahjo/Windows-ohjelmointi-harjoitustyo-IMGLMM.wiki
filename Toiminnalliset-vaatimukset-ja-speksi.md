@@ -11,12 +11,16 @@ Ohjelman tärkeimpänä toiminnallisuutena on tiedon hakeminen sekä sen käsitt
 Viimeisinpänä toimintona ohjelman on tarkoitus osata hakea tietyiltä vedonlyönti sivustoilta valitun ottelun kertoimia. Vedonlyönti sivuston web crawlaus toteutetaan selenium kirjatolla joka on suunniteltu web pohjaiset ohjelmien testaukseen.
 
 Alla olevassa kuvassa on kuvattu Ohjelmiston arkkitehtuuri toteutuksesta.
+
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/esportBook.png">
 
 ## Tietokanta
+Alla olevassa kuvassa on alustava suunitelma tietokanta ratkaisusta
+
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/EER.PNG" width="450">
 
 ## Mockup
+Käyttöliittymä on pyritty pitämään yksinkertaisen ja simppelinä
 
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/1.PNG" width="400">
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/2.PNG" width="400">
