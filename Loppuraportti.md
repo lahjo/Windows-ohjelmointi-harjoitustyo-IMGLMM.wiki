@@ -13,5 +13,12 @@ Tietokanta haku Linqu:lla jätettiin toteuttamatta ja jouduttiin korvaamaan json
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/main2.PNG" width="450">
 <img src="https://github.com/lahjo/Windows-ohjelmointi-harjoitustyo-IMGLMM/blob/master/kuvat/gameInfo.PNG" width="450">
 
+### Bugit & Jatkokehitys
+Tietoiset bugit liittyy tietokantaan. Tietokanta suunitelma on ontuva ja pitäisi suunitella uusiksi sekä ohjelmaan pitäisi saada tietokanta johon voidaan yhdistää suoraan.
+
+Jatkokehityksenä parantaa käyttöliittymä paremmaksi ja saada parempi ratkaisu nykyiseen tiedon hallintaan.
+
+### Loppuajatukset
+Kulunut aika tunteina lähentelee 110 h yhteensä (55h/hlo). Harjoitustyössä opetti että kannataa tutkia kaikki toiminallisuudet palveluissa ennekuin alkaa rakentaa sen varaan ohjelmistoa.
 
 
