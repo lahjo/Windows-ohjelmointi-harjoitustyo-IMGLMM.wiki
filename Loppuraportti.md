@@ -8,3 +8,6 @@ Toteutumatta jääneiden ominaisuuksia oli veikkaus sivustojen kertoimien haku o
 
 Tietokanta haku Linqu:lla jätettiin toteuttamatta ja jouduttiin korvaamaan json parseauksella koska kyseiseen tietokantaan ei saatu yhdistettyä ulkopuolelta.
 
+### Toteutettu käyttöliittymä
+
+
